@@ -81,7 +81,7 @@ GEM
       mini_portile (~> 0.6.0)
     puma (5.6.4)
       nio4r (~> 2.0)
-    rack (2.2.8)
+    rack (2.2.8.1)
     rack-test (0.6.3)
       rack (>= 1.0)
     rails (5.0.7.2)
